@@ -1,0 +1,2 @@
+# MedIntel Health
+A Next.js App Router frontend demonstration. Run npm install then npm run dev. Build: npm run build. All people, appointments, prices and metrics are fictional. Browser localStorage only. Never enter real health information. No authentication, live stream, clinical advice, medical records integration, actual bookings, or payments. Narrated previews use browser speech synthesis. No API keys required.
